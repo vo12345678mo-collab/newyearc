@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A New Year, A New Chapter ✨</title>
+  <meta name="description" content="A New Year surprise, crafted with love for my cousins." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ═══════════ LOADER ═══════════ -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-inner">
+      <div class="loader-emblem">
+        <svg class="loader-heart-svg" viewBox="0 0 100 95" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path
+            d="M50 86 C50 86 10 58 10 31 C10 15 22 5 36 5 C43 5 50 10 50 17 C50 10 57 5 64 5 C78 5 90 15 90 31 C90 58 50 86 50 86Z"
+            fill="#f1cc88"
+          />
+        </svg>
+      </div>
+      <h2 class="loader-title">A New Chapter Awaits</h2>
+      <p class="loader-sub">Crafting something special for you...</p>
+      <div class="loading-dots"><i>●</i><i>●</i><i>●</i></div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ═══════════ MUSIC TOGGLE ═══════════ -->
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Toggle music">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Music Off</span>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+
+  <!-- ═══════════ TOAST ═══════════ -->
+  <div class="toast hidden" id="toast" role="status"></div>
+
+  <!-- ═══════════ STARS / FIREWORKS CANVAS ═══════════ -->
+  <canvas id="stars-canvas"></canvas>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE 1 — COUNTDOWN
+       ═══════════════════════════════════════════ -->
+  <section class="page page-countdown active" id="page-countdown">
+    <div class="countdown-vignette"></div>
+
+    <div class="countdown-content">
+      <div class="countdown-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>December 31 · Welcome to 2027</span>
+        <span class="eyebrow-line"></span>
+      </div>
+
+      <h1 class="countdown-title">
+        Before the world welcomes another year,
+        <span class="italic-script">I have something special waiting for you...</span>
+      </h1>
+
+      <div class="clock-wrap" id="clock-wrap">
+        <div class="clock-unit">
+          <span class="clock-number" id="days">00</span>
+          <span class="clock-label">Days</span>
+        </div>
+        <span class="clock-colon">:</span>
+        <div class="clock-unit">
+          <span class="clock-number" id="hours">00</span>
+          <span class="clock-label">Hours</span>
+        </div>
+        <span class="clock-colon">:</span>
+        <div class="clock-unit">
+          <span class="clock-number" id="minutes">00</span>
+          <span class="clock-label">Minutes</span>
+        </div>
+        <span class="clock-colon">:</span>
+        <div class="clock-unit">
+          <span class="clock-number" id="seconds">00</span>
+          <span class="clock-label">Seconds</span>
+        </div>
+      </div>
+
+      <div class="countdown-actions" style="margin-bottom: 1.2rem;">
+        <button class="btn-ghost" id="preview-surprise-btn" type="button">
+          <span class="sparkle-icon">✨</span> Preview the Surprise
+        </button>
+      </div>
+
+      <div class="countdown-complete hidden" id="countdown-complete">
+        <h2>Happy New Year, Cousins! 🎉</h2>
+        <p>Our new chapter begins right now...</p>
+        <div class="countdown-actions">
+          <button class="btn-gold" id="enter-from-complete" type="button">
+            Enter Our Story →
+          </button>
+        </div>
+        <button class="btn-ghost" id="preview-early-btn" type="button">
+          <span class="sparkle-icon">✨</span> Preview Surprise Early
+        </button>
+      </div>
+
+      <p class="countdown-footnote">
+        Crafted with love · January 1, 2027 · 12:00 AM IST
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE 2 — THE WISH
+       ═══════════════════════════════════════════ -->
+  <section class="page page-wish" id="page-wish">
+    <div class="wish-bg-decor" aria-hidden="true">
+      <span class="float-decor d1">✦</span>
+      <span class="float-decor d2">❀</span>
+      <span class="float-decor d3">♡</span>
+      <span class="float-decor d4">✧</span>
+      <span class="float-decor d5">✿</span>
+      <span class="float-decor d6">♡</span>
+    </div>
+
+    <div class="wish-topbar">
+      <button class="mini-btn" id="back-to-countdown" type="button">← Countdown</button>
+      <span class="chapter-pill">Chapter I · A Wish For You</span>
+      <span class="chapter-pill">January 1st, 2027</span>
+    </div>
+
+    <div class="wish-container">
+      <div class="wish-hero">
+        <span class="hero-script">to my favourite cousins ✨</span>
+        <h1>
+          Happy New Year, My Favourite People
+          <span class="heading-heart">🎉</span>
+        </h1>
+        <p class="subtitle">
+          Another year, another chapter, and a thousand more memories
+          with the people who feel like home.
+        </p>
+      </div>
+
+      <div class="wish-card-wrap">
+        <div class="wish-card">
+          <span class="wish-card-corner tl"></span>
+          <span class="wish-card-corner tr"></span>
+          <span class="wish-card-corner bl"></span>
+          <span class="wish-card-corner br"></span>
+          <span class="paper-pin"></span>
+
+          <div class="wish-seal" id="wax-seal" role="button" tabindex="0" aria-label="Secret message">
+            <span class="seal-initials">✦</span>
+          </div>
+
+          <p class="wish-salutation">Hey cousins,</p>
+          <div class="wish-body">
+            <p>🎉 <strong>Happy New Year, everyone!</strong> 🎉</p>
+
+           
+
+
+<p>You all are the reason my year became even more beautiful and memorable. I'm genuinely so lucky to have people like you in my life.</p>
+
+<p>I'm sorry if I ever annoyed you, bothered you, or said something that hurt you. I never meant to make anyone feel bad.</p>
+
+<p>Thank you for all the laughter, crazy moments, endless memories, and for always being there. I'm truly lucky to have brothers and sisters like you all.</p>
+
+<p>I hope this year brings us even more happiness, adventures, fun, and unforgettable memories together.</p>
+
+<p><strong>Love you guys so much! ❤️</strong></p>
+
+
+            <p class="wish-closing">Happy New Year, my favourite people. ❤️</p>
+          </div>
+          <p class="wish-signature">— with all my love</p>
+        </div>
+      </div>
+
+      <div class="wish-cta">
+        <button class="btn-primary" id="open-surprise-btn" type="button">
+          Open Our Memory Rainfall
+          <span class="btn-arrow">→</span>
+        </button>
+        <p class="cta-subtext">32 little moments, raining down for you...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE 3 — MEMORY RAINFALL (falling photos)
+       ═══════════════════════════════════════════ -->
+  <section class="page page-slideshow" id="page-slideshow">
+    <div class="slideshow-bg-glow"></div>
+
+    <div class="slideshow-topbar">
+      <button class="mini-btn" id="back-to-wish" type="button">← The Wish</button>
+      <span class="slideshow-title-badge">
+        <span class="badge-star">✦</span>
+        Our Memory Rainfall
+        <span class="badge-star">✦</span>
+      </span>
+      <span class="slide-counter" id="slide-counter">32 memories</span>
+    </div>
+
+    <!-- The falling photo stage -->
+    <div class="rain-stage" id="rain-stage">
+      <div class="rain-layer" id="rain-layer"></div>
+      <div class="rain-vignette"></div>
+    </div>
+
+    <div class="slideshow-controls">
+      <button class="nav-btn" id="rain-toggle" type="button">⏸ Pause Rain</button>
+      <button class="nav-btn" id="rain-replay" type="button">↻ Replay</button>
+    </div>
+
+    <p class="slideshow-hint">Photos fall from the top — tap a photo to see it up close</p>
+
+    <!-- Lightbox for tapped photo -->
+    <div class="photo-lightbox hidden" id="photo-lightbox">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">×</button>
+      <img id="lightbox-img" src="" alt="Memory" />
+    </div>
+  </section>
+
+  <!-- ═══════════ SLIDESHOW OPENING TRANSITION ═══════════ -->
+  <div class="transition-overlay hidden" id="transition-overlay" aria-hidden="true">
+    <div class="transition-stage">
+      <div class="mini-album">
+        <div class="mini-album-glow"></div>
+        <div class="mini-album-back"></div>
+        <div class="mini-album-photo p1"></div>
+        <div class="mini-album-photo p2"></div>
+        <div class="mini-album-photo p3"></div>
+        <div class="mini-album-front">
+          <span class="mini-album-year">2027</span>
+          <span class="mini-album-sub">our memories</span>
+        </div>
+      </div>
+      <p class="transition-text">Letting the memories fall...</p>
+    </div>
+  </div>
+
+  <noscript>
+    Please enable JavaScript to experience this New Year surprise ❤️
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
